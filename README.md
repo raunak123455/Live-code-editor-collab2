@@ -1,8 +1,8 @@
-# CodeBlend: Real-Time Collaborative Code Editor
+# CodeMaxxer: Real-Time Collaborative Code Editor
 
 ![CodeBlend Logo](https://lh3.googleusercontent.com/u/0/drive-viewer/AEYmBYSVYEUB6Eu_ic8-5YK2JKP9szIw-B6ZY6-m8i3preDyPqw6JKhnuMGq8FcDN_o5ZMu5yNDuSZWwa2BjB5UDmqq6WR4K=w1920-h937)
 
-## Why CodeBlend?
+## Why CodeMaxxer?
 
 - Boost Productivity and Innovation: Foster teamwork, knowledge sharing, and  • rapid problem-solving through real-time collaboration. 
 
